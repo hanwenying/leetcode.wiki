@@ -2,7 +2,7 @@
 
 Let's try to modify the list that was passed to a method:
 
-def try_to_change_list_contents(the_list):
+`def try_to_change_list_contents(the_list):
     print 'got', the_list
     the_list.append('four')
     print 'changed to', the_list
@@ -17,7 +17,7 @@ Output:
 before, outer_list = ['one', 'two', 'three']
 got ['one', 'two', 'three']
 changed to ['one', 'two', 'three', 'four']
-after, outer_list = ['one', 'two', 'three', 'four']
+after, outer_list = ['one', 'two', 'three', 'four']`
 Since the parameter passed in is a reference to outer_list, not a copy of it, we can use the mutating list methods to change it and have the changes reflected in the outer scope.
 
 Now let's see what happens when we try to change the reference that was passed in as a parameter:
