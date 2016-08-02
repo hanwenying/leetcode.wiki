@@ -27,6 +27,7 @@ Now let's see what happens when we try to change the reference that was passed i
         print 'got', the_list
         the_list = ['and', 'we', 'can', 'not', 'lie']
         print 'set to', the_list
+
     outer_list = ['we', 'like', 'proper', 'English']
     print 'before, outer_list =', outer_list
     try_to_change_list_reference(outer_list)
