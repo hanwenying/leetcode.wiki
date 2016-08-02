@@ -8,7 +8,7 @@ Let's try to modify the list that was passed to a method:
     the_list.append('four')
     print 'changed to', the_list
 
-outer_list = ['one', 'two', 'three']
+`outer_list = ['one', 'two', 'three']`
 
 print 'before, outer_list =', outer_list
 try_to_change_list_contents(outer_list)
