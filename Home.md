@@ -8,6 +8,7 @@ Let's try to modify the list that was passed to a method:
         print 'changed to', the_list
 
     outer_list = ['one', 'two', 'three']
+
     print 'before, outer_list =', outer_list
     try_to_change_list_contents(outer_list)
     print 'after, outer_list =', outer_list
@@ -29,6 +30,7 @@ Now let's see what happens when we try to change the reference that was passed i
         print 'set to', the_list
 
     outer_list = ['we', 'like', 'proper', 'English']
+
     print 'before, outer_list =', outer_list
     try_to_change_list_reference(outer_list)
     print 'after, outer_list =', outer_list
@@ -48,20 +50,22 @@ It's immutable, so there's nothing we can do to change the contents of the strin
 
 Now, let's try to change the reference
 
-def try_to_change_string_reference(the_string):
-    print 'got', the_string
-    the_string = 'In a kingdom by the sea'
-    print 'set to', the_string
+    def try_to_change_string_reference(the_string):
+        print 'got', the_string
+        the_string = 'In a kingdom by the sea'
+        print 'set to', the_string
 
-outer_string = 'It was many and many a year ago'
+    outer_string = 'It was many and many a year ago'
 
-print 'before, outer_string =', outer_string
-try_to_change_string_reference(outer_string)
-print 'after, outer_string =', outer_string
+    print 'before, outer_string =', outer_string
+    try_to_change_string_reference(outer_string)
+    print 'after, outer_string =', outer_string
 
 Output:
-before, outer_string = It was many and many a year ago
-got It was many and many a year ago
-set to In a kingdom by the sea
-after, outer_string = It was many and many a year ago
+
+    before, outer_string = It was many and many a year ago
+    got It was many and many a year ago
+    set to In a kingdom by the sea
+    after, outer_string = It was many and many a year ago
+
 ![](http://i.stack.imgur.com/FdaCu.png)
