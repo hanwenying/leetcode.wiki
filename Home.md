@@ -2,10 +2,10 @@
 
 Let's try to modify the list that was passed to a method:
 
-`def try_to_change_list_contents(the_list):
-    print 'got', the_list
-    the_list.append('four')
-    print 'changed to', the_list`
+`def try_to_change_list_contents(the_list):`
+    `print 'got', the_list`
+    `the_list.append('four')`
+    `print 'changed to', the_list`
 
 outer_list = ['one', 'two', 'three']
 
