@@ -13,6 +13,7 @@ Let's try to modify the list that was passed to a method:
     print 'after, outer_list =', outer_list
 
 Output:
+
     before, outer_list = ['one', 'two', 'three']
     got ['one', 'two', 'three']
     changed to ['one', 'two', 'three', 'four']
